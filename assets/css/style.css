@@ -1250,4 +1250,53 @@ ul, li {
   .contact-grid {
     grid-template-columns: 1fr;
   }
+   /* ================================
+   RESPONSIVE للموبايل
+   ================================ */
+@media (max-width: 768px) {
+
+  /* خَلّي كل الأعمدة تأخذ عرض كامل في الجوال */
+  .col-lg-6,
+  .col-lg-4,
+  .col-lg-3 {
+    flex: 0 0 100%;
+    max-width: 100%;
+  }
+
+  /* البانر الرئيسي */
+  .main-banner {
+    padding: 140px 0 80px;
+    text-align: center;
+  }
+
+  .main-banner .caption {
+    text-align: center;
+    margin-bottom: 30px;
+  }
+
+  .main-banner .right-image {
+    margin-top: 30px;
+  }
+
+  /* الهيدر والقائمة في الجوال */
+  .header-area .main-nav {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 10px 20px;
+  }
+
+  .header-area .main-nav .nav {
+    margin-top: 10px;
+    gap: 8px;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+  }
+
+  .header-area .main-nav .nav li a {
+    padding: 6px 12px;
+    font-size: 13px;
+  }
 }
+
+}
+
