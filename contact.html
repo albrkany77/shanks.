@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Game Store - Contact Us</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- ملف التنسيقات الأساسي لمشروعك -->
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body class="shop-page">
+  <!-- ====== الهيدر نفسه حق الموقع ====== -->
+  <header class="header-area header-sticky">
+    <div class="container">
+      <div class="row">
+        <div class="col-12">
+          <nav class="main-nav">
+            <!-- Logo -->
+            <a href="index.html" class="logo">
+              <img src="assets/images/One-Piece-Logo.png" alt="Game Store Logo" style="width: 158px;" />
+            </a>
+
+            <!-- Menu -->
+            <ul class="nav">
+              <li><a href="index.html">Home</a></li>
+              <li><a href="shop.html">Our Shop</a></li>
+              <li><a href="product-details.html">Product Details</a></li>
+              <li><a href="contact.html" class="active">Contact Us</a></li>
+
+              <li><a href="login.html">Sign In</a></li>
+            </ul>
+
+            <!-- زر القائمة للموبايل -->
+            <a class="menu-trigger">
+              <span>Menu</span>
+            </a>
+          </nav>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ====== الهيرو العلوي الأزرق ====== -->
+  <section class="shop-hero">
+    <div class="container">
+      <h1>Contact Us</h1>
+      <p class="breadcrumb">
+        Home &gt; Contact Us
+      </p>
+    </div>
+  </section>
+
+  <!-- ====== سكشن التواصل ====== -->
+  <main class="contact-section">
+    <div class="container">
+      <div class="contact-layout">
+        <!-- كرت معلومات التواصل -->
+        <div class="contact-info-card">
+          <h2>Get In Touch</h2>
+          <p class="contact-info-text">
+            If you have any questions about games, orders, or technical support,
+            feel free to contact us anytime.
+            <br>
+            <span class="contact-info-text-ar">
+              إذا كان لديك أي استفسار حول الألعاب أو الطلبات أو الدعم الفني،
+              تواصل معنا في أي وقت.
+            </span>
+          </p>
+
+          <div class="contact-info-list">
+            <div class="contact-info-item">
+              <span class="contact-info-label">Email</span>
+              <span class="contact-info-value">albrkany445@gmail.com</span>
+            </div>
+
+            <div class="contact-info-item">
+              <span class="contact-info-label">Phone</span>
+              <span class="contact-info-value">+967 776233361</span>
+            </div>
+
+            <div class="contact-info-item">
+              <span class="contact-info-label">WhatsApp</span>
+              <span class="contact-info-value">+967 738647505</span>
+            </div>
+
+            <div class="contact-info-item">
+              <span class="contact-info-label">Address</span>
+              <span class="contact-info-value">marwb, Yemen</span>
+            </div>
+          </div>
+
+          <p class="contact-small-note">
+            Working Hours: 9:00 AM – 10:00 PM (GMT+3)
+          </p>
+        </div>
+
+        <!-- كرت نموذج الرسالة -->
+        <div class="contact-form-card">
+          <h2>Send Us a Message</h2>
+          <p class="contact-form-text">
+            Fill in the form below and we will get back to you as soon as possible.
+          </p>
+
+          <form id="contact-form" class="contact-form">
+            <div class="contact-row">
+              <div class="contact-form-group">
+                <label for="contact-name">Full Name</label>
+                <input id="contact-name" type="text" placeholder="Your Name" required />
+              </div>
+
+              <div class="contact-form-group">
+                <label for="contact-email">Email Address</label>
+                <input id="contact-email" type="email" placeholder="you@example.com" required />
+              </div>
+            </div>
+
+            <div class="contact-form-group">
+              <label for="contact-subject">Subject</label>
+              <input id="contact-subject" type="text" placeholder="Order issue, game inquiry..." required />
+            </div>
+
+            <div class="contact-form-group">
+              <label for="contact-message">Message</label>
+              <textarea id="contact-message" rows="5" placeholder="Write your message here..." required></textarea>
+            </div>
+
+            <button type="submit" class="btn-primary contact-btn">Send Message</button>
+
+            <div id="contact-status" class="contact-status"></div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- ====== الفوتر (صورة الخلفية) ====== -->
+  <footer class="footer-image">
+    <div class="container">
+      <p>© 2025 Game Store. developer Shanks</p>
+    </div>
+  </footer>
+
+  <!-- سكربت بسيط للكونتاكت (تجريبي فقط) -->
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      const form = document.getElementById('contact-form');
+      const statusBox = document.getElementById('contact-status');
+
+      if (!form) return;
+
+      form.addEventListener('submit', function (e) {
+        e.preventDefault();
+
+        // هنا مشروعنا تجريبي، ما في إرسال حقيقي للسيرفر
+        if (statusBox) {
+          statusBox.textContent = 'تم إرسال رسالتك بنجاح (تجريبي). شكراً لتواصلك معنا.';
+        } else {
+          alert('تم إرسال رسالتك بنجاح (تجريبي).');
+        }
+
+        // مسح الحقول بعد الإرسال (اختياري)
+        form.reset();
+      });
+    });
+  </script>
+
+  <!-- سكربت المشروع الرئيسي (لو تحتاجه) -->
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

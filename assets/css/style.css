@@ -1,0 +1,1253 @@
+/* =========================================================
+   1) RESET عام لعناصر HTML
+   ========================================================= */
+html, body, div, span, applet, object, iframe,
+h1, h2, h3, h4, h5, h6, p, blockquote, pre,
+a, abbr, acronym, address, big, cite, code,
+del, dfn, em, img, ins, kbd, q, s, samp,
+small, strike, strong, sub, sup, tt, var,
+b, u, i, center, dl, dt, dd, ol, ul, li,
+fieldset, form, label, legend, table, caption,
+tbody, tfoot, thead, tr, th, td, article,
+aside, canvas, details, embed, figure,
+figcaption, footer, header, hgroup, menu,
+nav, output, ruby, section, summary, time,
+mark, audio, video {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  font-size: 100%;
+  font: inherit;
+  vertical-align: baseline;
+}
+
+/* جعل العناصر الحديثة Block في المتصفحات القديمة */
+article, aside, details, figcaption, figure,
+footer, header, hgroup, menu, nav, section {
+  display: block;
+}
+
+/* =========================================================
+   2) إعدادات أساسية للصفحة والخطوط
+   ========================================================= */
+body {
+  font-family: "Poppins", sans-serif;
+  -ms-text-size-adjust: 100%;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: #ffffff;         /* الخلفية العامة بيضاء مثل القالب */
+}
+
+/* لو حبيت تميز الصفحة الرئيسية بكلاس home-page */
+body.home-page {
+  background-color: #ffffff;
+}
+
+a {
+  text-decoration: none !important;
+}
+
+ul, li {
+  list-style: none;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+::selection,
+:-moz-selection {
+  background: #e75e8d;
+  color: #fff;
+}
+
+/* حاوية عامة بعرض ثابت */
+.container {
+  width: 90%;
+  max-width: 1320px;
+  margin: 0 auto;
+}
+
+/* =========================================================
+   3) الهيدر والقائمة العلوية
+   ========================================================= */
+.header-area {
+  position: absolute;
+  top: 40px;
+  left: 0;
+  right: 0;
+  z-index: 100;
+  background-color: transparent;
+  transition: all 0.5s ease;
+}
+
+.header-area .main-nav {
+  background: transparent;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-radius: 50px;
+  padding: 0 30px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.header-area .main-nav .logo {
+  flex-basis: 25%;
+  margin-right: 15px;
+}
+
+.header-area .main-nav .logo img {
+  max-width: 100%;
+}
+
+.header-area .main-nav .nav {
+  display: flex;
+  align-items: center;
+  flex-basis: 75%;
+  justify-content: flex-end;
+  gap: 10px;
+}
+
+.header-area .main-nav .nav li a {
+  display: block;
+  padding: 0 20px;
+  border-radius: 20px;
+  font-weight: 300;
+  font-size: 15px;
+  height: 40px;
+  line-height: 40px;
+  text-transform: capitalize;
+  color: #fff;
+  transition: all 0.4s ease;
+}
+
+.header-area .main-nav .nav li a.active,
+.header-area .main-nav .nav li a:hover {
+  background-color: #e75e8d;
+  color: #fff;
+}
+
+.menu-trigger {
+  display: none;
+  cursor: pointer;
+  font-size: 16px;
+  color: #fff;
+}
+
+/* =========================================================
+   4) البانر الرئيسي للصفحة الرئيسية
+   ========================================================= */
+.main-banner {
+  background-image: url(../images/banner-bg.jpg);
+  background-position: center bottom;
+  background-repeat: no-repeat;
+  background-size: cover;
+  border-radius: 0 0 150px 150px;
+  padding: 225px 0;
+}
+
+/* نص البانر */
+.main-banner .caption h6 {
+  font-size: 20px;
+  text-transform: uppercase;
+  color: #fff;
+  font-weight: 500;
+  letter-spacing: 0.5px;
+  margin-bottom: 15px;
+}
+
+.main-banner .caption h2 {
+  font-size: 48px;
+  color: #fff;
+  font-weight: 700;
+  margin-bottom: 25px;
+}
+
+.main-banner .caption p {
+  font-size: 15px;
+  color: #fff;
+  line-height: 1.8;
+  max-width: 460px;
+  margin-bottom: 30px;
+}
+
+/* صندوق بحث داخل البانر */
+.main-banner .search-input form {
+  display: flex;
+  align-items: center;
+  background-color: #fff;
+  border-radius: 25px;
+  overflow: hidden;
+  max-width: 420px;
+}
+
+.main-banner .search-input input {
+  flex: 1;
+  height: 50px;
+  border: none;
+  outline: none;
+  padding: 0 20px;
+  font-size: 14px;
+  color: #7a7a7a;
+}
+
+.main-banner .search-input button {
+  height: 50px;
+  padding: 0 25px;
+  border: none;
+  outline: none;
+  background-color: #ee626b;
+  color: #fff;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+/* صورة اللعبة على يمين البانر */
+.main-banner .right-image {
+  position: relative;
+}
+
+.main-banner .right-image img {
+  border-radius: 25px;
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+}
+
+/* دائرة السعر */
+.main-banner .right-image .price {
+  position: absolute;
+  left: -25px;
+  top: 25px;
+  width: 90px;
+  height: 90px;
+  background-color: #ee626b;
+  color: #fff;
+  border-radius: 50%;
+  font-size: 20px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* مربع الخصم */
+.main-banner .right-image .offer {
+  position: absolute;
+  right: 25px;
+  bottom: 25px;
+  background-color: #1f2122;
+  color: #fff;
+  padding: 8px 18px;
+  border-radius: 20px;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+/* =========================================================
+   5) نظام Grid بسيط مثل Bootstrap
+   ========================================================= */
+.row {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.col-12 {
+  flex: 0 0 100%;
+  max-width: 100%;
+  padding: 0 15px;
+}
+
+.col-lg-6 {
+  flex: 0 0 50%;
+  max-width: 50%;
+  padding: 0 15px;
+}
+
+.col-lg-4 {
+  flex: 0 0 33.3333%;
+  max-width: 33.3333%;
+  padding: 0 15px;
+}
+
+.col-lg-3 {
+  flex: 0 0 25%;
+  max-width: 25%;
+  padding: 0 15px;
+}
+
+.offset-lg-2 {
+  margin-left: 16.6667%;
+}
+
+/* =========================================================
+   6) قسم المميزات تحت البانر (Features)
+   ========================================================= */
+.features {
+  margin-top: -80px;   /* يرفع السكشن ليتداخل مع البانر */
+  padding-bottom: 80px;
+}
+
+.features .feature-item {
+  background-color: #1f2122;
+  border-radius: 25px;
+  padding: 25px 20px;
+  margin-bottom: 30px;
+  text-align: left;
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.3);
+}
+
+.features .feature-item h4 {
+  font-size: 18px;
+  color: #fff;
+  margin-bottom: 12px;
+}
+
+.features .feature-item p {
+  font-size: 14px;
+  color: rgba(255, 255, 255, 0.75);
+  line-height: 1.7;
+}
+
+/* =========================================================
+   7) قسم Trending Games في الصفحة الرئيسية
+   ========================================================= */
+.trending-games {
+  padding: 80px 0;
+  background-color: #ffffff;   /* مثل القالب – خلفية بيضاء */
+}
+
+.trending-games .trending-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 25px;
+}
+
+.trending-games .section-tag {
+  display: block;
+  font-size: 12px;
+  text-transform: uppercase;
+  color: #e75e8d;
+  font-weight: 600;
+  letter-spacing: 1px;
+  margin-bottom: 6px;
+}
+
+.trending-games .trending-header .left h3 {
+  font-size: 26px;
+  font-weight: 700;
+  color: #1e1e1e;
+}
+
+.trending-games .view-all-btn {
+  display: inline-block;
+  padding: 8px 18px;
+  background-color: #e75e8d;
+  color: #fff;
+  border-radius: 20px;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+/* كروت الألعاب في Trending */
+.trending-games .game-item {
+  background-color: #1f2122;
+  border-radius: 25px;
+  padding: 20px;
+  margin-bottom: 30px;
+  text-align: center;
+  transition: 0.3s ease;
+}
+
+.trending-games .game-item:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
+}
+
+/* توحيد حجم الصور في Trending */
+.trending-games .game-item img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 18px;
+  display: block;
+  margin-bottom: 15px;
+}
+
+.trending-games .game-item h4 {
+  color: #fff;
+  font-size: 18px;
+  margin-bottom: 5px;
+}
+
+.trending-games .game-item .category {
+  font-size: 14px;
+  color: #e75e8d;
+}
+
+/* =========================================================
+   8) قسم Most Played (TOP GAMES)
+   ========================================================= */
+.most-played {
+  padding: 80px 0;
+  background-color: #f7f7f7;        /* فقاعة فاتحة مثل القالب */
+  border-radius: 120px 120px 0 0;   /* انحناء من الأعلى */
+  margin-top: 80px;
+}
+
+.most-played .mp-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 30px;
+}
+
+.most-played .section-tag {
+  display: block;
+  font-size: 12px;
+  text-transform: uppercase;
+  color: #e75e8d;
+  margin-bottom: 6px;
+  font-weight: 600;
+}
+
+.most-played .mp-header .left h3 {
+  font-size: 28px;
+  font-weight: 700;
+  color: #1e1e1e;
+}
+
+.most-played .mp-view-all {
+  padding: 10px 20px;
+  background-color: #e75e8d;
+  color: #fff;
+  border-radius: 20px;
+  font-size: 14px;
+}
+
+/* شبكة الكروت في Most Played */
+.most-played .mp-list {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 24px;
+}
+
+/* كرت لعبة واحدة في Most Played */
+.most-played .mp-item {
+  background-color: transparent;
+  border-radius: 25px;
+  padding: 15px;
+  text-align: center;
+  transition: 0.3s;
+}
+
+.most-played .mp-item:hover {
+  background-color:  #ffffff; 
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+  transform: translateY(-6px);
+}
+
+/* توحيد حجم صور Most Played */
+.most-played .mp-item img {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+  border-radius: 18px;
+  margin-bottom: 10px;
+}
+
+.most-played .mp-item .category {
+  font-size: 13px;
+  color: #777;
+}
+
+.most-played .mp-item h4 {
+  font-size: 16px;
+  font-weight: 600;
+  color: #ffffff;  /* يطلع واضح بعد الهوفر الداكن */
+  margin: 5px 0 10px;
+}
+
+.most-played .mp-explore {
+  display: inline-block;
+  padding: 6px 16px;
+  background-color: #e75e8d;
+  color: #fff;
+  border-radius: 20px;
+  font-size: 13px;
+}
+
+/* =========================================================
+   9) قسم Top Categories
+   ========================================================= */
+.top-categories {
+  padding: 80px 0;
+  background-color: #ffffff;   /* نفس القالب – خلفية بيضاء */
+}
+
+.top-categories .tc-header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.top-categories .tc-header .section-tag {
+  display: block;
+  font-size: 12px;
+  text-transform: uppercase;
+  color: #e75e8d;
+  font-weight: 600;
+  letter-spacing: 1px;
+  margin-bottom: 8px;
+}
+
+.top-categories .tc-header h3 {
+  font-size: 26px;
+  font-weight: 700;
+  color: #1e1e1e;
+}
+
+/* شبكة الكاتيجوري */
+.top-categories .tc-list {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 24px;
+}
+
+/* كرت كاتيجوري واحد */
+.top-categories .tc-item {
+  background-color: #007bff;
+  border-radius: 20px;
+  overflow: hidden;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.top-categories .tc-item .label {
+  text-align: center;
+  padding: 8px 0;
+  font-size: 14px;
+  font-weight: 600;
+  color: #ffffff;
+}
+
+.top-categories .tc-item .thumb {
+  background-color: #1f2122;
+}
+
+.top-categories .tc-item .thumb img {
+  width: 100%;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 0 0 18px 18px;
+  display: block;
+}
+
+/* هوفر الكاتيجوري */
+.top-categories .tc-item:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+}
+
+/* =========================================================
+   10) قسم Offer & Newsletter في أسفل الصفحة
+   ========================================================= */
+.offer-newsletter {
+  padding: 80px 0;
+  background-color: #ffffff;
+}
+
+.offer-newsletter .offer-wrapper {
+  display: grid;
+  grid-template-columns: 1.2fr 1.6fr 1.2fr; /* يسار - صورة - يمين */
+  gap: 20px;
+  align-items: center;
+}
+
+/* البطاقات (يسار/يمين) */
+.offer-newsletter .offer-card {
+  background-color: #ffffff;
+  border-radius: 25px;
+  padding: 30px 25px;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.15);
+}
+
+.offer-newsletter .offer-card .small-title {
+  font-size: 12px;
+  text-transform: uppercase;
+  font-weight: 600;
+  color: #e75e8d;
+  margin-bottom: 8px;
+}
+
+.offer-newsletter .offer-card h3 {
+  font-size: 22px;
+  font-weight: 700;
+  color: #1e1e1e;
+  margin-bottom: 15px;
+}
+
+.offer-newsletter .offer-card p {
+  font-size: 14px;
+  color: #777;
+  margin-bottom: 20px;
+}
+
+.offer-newsletter .btn-shop {
+  display: inline-block;
+  padding: 10px 24px;
+  background-color: #e75e8d;
+  color: #fff;
+  border-radius: 25px;
+  font-size: 14px;
+}
+
+/* صورة المنتصف */
+.offer-newsletter .offer-image img {
+  width: 100%;
+  border-radius: 25px;
+  display: block;
+}
+
+/* فورم النشرة البريدية */
+.offer-newsletter .newsletter-form {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.offer-newsletter .newsletter-form input {
+  flex: 1;
+  padding: 10px 14px;
+  border-radius: 20px;
+  border: 1px solid #ddd;
+  font-size: 14px;
+  outline: none;
+}
+
+.offer-newsletter .newsletter-form button {
+  padding: 10px 18px;
+  border-radius: 20px;
+  border: none;
+  background-color: #e75e8d;
+  color: #fff;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+/* =========================================================
+   11) الفوتر مع الخلفية الزرقاء المنحنية
+   ========================================================= */
+.footer-image {
+  background-image: url('../images/footer-bg.jpg');
+  background-size: cover;
+  background-position: center top;
+  background-repeat: no-repeat;
+  padding-top: 150px;
+  padding-bottom: 40px;
+  text-align: center;
+  color: #ffffff;
+  font-size: 14px;
+  border-radius: 160px 160px 0 0;
+  margin-top: 100px;
+}
+
+/* =========================================================
+   12) SHOP PAGE – شريط OUR SHOP العلوي
+   ========================================================= */
+.shop-hero {
+  background-image: url('../images/page-heading-bg.jpg'),
+                    linear-gradient(135deg, #0171f9 0%, #0156c4 100%);
+  background-size: cover;
+  background-position: center top;
+  background-repeat: no-repeat;
+  color: #ffffff;
+  text-align: center;
+  padding: 140px 0 110px;
+  border-radius: 0 0 180px 180px;
+}
+
+.shop-hero h1 {
+  font-size: 36px;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.shop-hero .breadcrumb {
+  font-size: 14px;
+  opacity: 0.9;
+}
+
+/* =========================================================
+   13) محتوى صفحة المتجر (الفلاتر + كروت الألعاب)
+   ========================================================= */
+.shop-content {
+  background-color: #ffffff;
+  padding: 60px 0 80px;
+}
+
+.shop-content .container {
+  max-width: 1200px;
+  margin: auto;
+}
+
+/* أزرار الفلترة */
+.shop-content .filter-row {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.shop-content .filter-btn {
+  display: inline-block;
+  padding: 8px 18px;
+  border-radius: 20px;
+  background-color: #f5f5f5;
+  border: none;
+  color: #333;
+  font-size: 13px;
+  margin: 0 5px;
+  cursor: pointer;
+}
+
+.shop-content .filter-btn.active {
+  background-color: #e75e8d;
+  color: #fff;
+}
+
+/* شبكة كروت المتجر */
+.shop-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 30px;
+  margin-top: 30px;
+}
+
+/* كرت لعبة في المتجر */
+.shop-card {
+  background-color: #ffffff;
+  border-radius: 22px;
+  overflow: hidden;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+  transition: 0.25s;
+}
+
+.shop-card-link {
+  text-decoration: none;
+  display: block;
+  color: inherit;
+}
+
+.shop-card-link:hover .shop-card {
+  transform: translateY(-6px);
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.18);
+}
+
+/* صندوق الصورة في الكرت – حجم ثابت لكل الصور */
+.shop-card .thumb {
+  width: 100%;
+  height: 220px;
+  overflow: hidden;
+  border-radius: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.shop-card .thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* شارة السعر */
+.shop-card .price-badge {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  background-color: #0171f9;
+  color: #fff;
+  border-radius: 18px;
+  padding: 6px 10px;
+  font-size: 11px;
+  text-align: right;
+  line-height: 1.2;
+}
+
+.shop-card .price-badge .old-price {
+  text-decoration: line-through;
+  opacity: 0.8;
+}
+
+/* النص أسفل الصورة */
+.shop-card .card-info {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 18px 16px;
+}
+
+.shop-card .card-info .text .category {
+  display: block;
+  font-size: 12px;
+  color: #777;
+}
+
+.shop-card .card-info .text h4 {
+  font-size: 15px;
+  font-weight: 600;
+  color: #1e1e1e;
+}
+
+/* زر السلة */
+.shop-card .cart-btn {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  border: none;
+  background-color: #e75e8d;
+  cursor: pointer;
+}
+
+/* ترقيم الصفحات */
+.shop-pagination {
+  margin-top: 40px;
+  text-align: center;
+}
+
+.shop-pagination .page-btn {
+  display: inline-block;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  line-height: 30px;
+  text-align: center;
+  margin: 0 4px;
+  font-size: 13px;
+  background-color: #eeeeee;
+  color: #333;
+  border: none;
+  cursor: pointer;
+}
+
+.shop-pagination .page-btn.active {
+  background-color: #0171f9;
+  color: #fff;
+}
+
+/* =========================================================
+   14) صفحة تفاصيل اللعبة Product Details
+   ========================================================= */
+.product-details {
+  background-color: #ffffff;
+  padding: 80px 0 100px;
+}
+
+/* تخطيط قسم التفاصيل */
+.product-details-layout {
+  display: flex;
+  align-items: flex-start;
+  gap: 40px;
+}
+
+/* صندوق صورة اللعبة */
+.product-details-image {
+  position: relative;
+  flex: 0 0 420px;
+  max-width: 420px;
+  border-radius: 24px;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.12);
+  background-color: #000;
+}
+
+.product-details-image img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* تاج الخصم */
+.product-details-image .product-tag {
+  position: absolute;
+  top: 18px;
+  left: 18px;
+  background-color: #e75e8d;
+  color: #fff;
+  padding: 6px 14px;
+  border-radius: 18px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+/* معلومات اللعبة يمين الصورة */
+.product-details-info {
+  padding-top: 10px;
+}
+
+.product-title {
+  font-size: 28px;
+  font-weight: 700;
+  color: #111827;
+  margin-bottom: 10px;
+}
+
+/* بيانات (Genre, Mode, Platform) */
+.product-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 20px;
+  font-size: 13px;
+  color: #6b7280;
+  margin-bottom: 20px;
+}
+
+.product-meta .meta-item strong {
+  color: #111827;
+}
+
+/* الأسعار */
+.product-price-box {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 18px;
+}
+
+.product-price-box .old-price {
+  text-decoration: line-through;
+  color: #9ca3af;
+  font-size: 14px;
+}
+
+.product-price-box .new-price {
+  color: #111827;
+  font-size: 22px;
+  font-weight: 700;
+}
+
+.product-price-box .discount-badge {
+  background-color: #e75e8d;
+  color: #fff;
+  padding: 4px 10px;
+  border-radius: 14px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+/* وصف اللعبة */
+.product-description {
+  font-size: 14px;
+  line-height: 1.8;
+  color: #4b5563;
+  margin-bottom: 18px;
+}
+
+/* مميزات اللعبة (قائمة) */
+.product-features {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 22px;
+  font-size: 14px;
+  color: #374151;
+}
+
+.product-features li {
+  margin-bottom: 6px;
+}
+
+/* الأزرار (Buy / Wishlist) */
+.product-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.btn-primary,
+.btn-secondary {
+  border: none;
+  cursor: pointer;
+  border-radius: 999px;
+  padding: 10px 22px;
+  font-size: 14px;
+  font-weight: 600;
+  transition: 0.25s;
+}
+
+.btn-primary {
+  background-color: #0171f9;
+  color: #fff;
+}
+
+.btn-primary:hover {
+  background-color: #0059c4;
+}
+
+.btn-secondary {
+  background-color: #f3f4f6;
+  color: #111827;
+}
+
+.btn-secondary:hover {
+  background-color: #e5e7eb;
+}
+
+/* معلومات إضافية أسفل الأزرار */
+.product-extra p {
+  font-size: 13px;
+  color: #6b7280;
+  margin-bottom: 4px;
+}
+
+/* =========================================================
+   15) RESPONSIVE – للموبايل
+   ========================================================= */
+@media (max-width: 991px) {
+  .product-details-layout {
+    flex-direction: column;
+  }
+
+  .product-details-image {
+    max-width: 420px;
+    margin: 0 auto 20px;
+  }
+
+  .most-played .mp-list {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .top-categories .tc-list {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .shop-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 576px) {
+  .most-played .mp-list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .top-categories .tc-list,
+  .shop-grid {
+    grid-template-columns: repeat(1, minmax(0, 1fr));
+  }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.trending-games .game-item {
+  background-color: #f3f3f3;   /* اللون الفاتح مثل اللي بالصورة */
+  border-radius: 25px;
+  padding: 20px;
+  margin-bottom: 30px;
+  text-align: left;            /* لأنها في المثال محاذاة يسار */
+  transition: 0.3s ease;
+  border: 1px solid #eaeaea;   /* يعطي إطار خفيف جميل */
+}
+.trending-games .game-item h4 {
+  color: #111;   /* غامق */
+  font-size: 18px;
+  margin-bottom: 5px;
+}
+.most-played .mp-item {
+  background-color: #ffffff;       /* خلفية الكارد */
+  border-radius: 25px;             /* انحناء كامل */
+  padding: 15px;
+  text-align: center;
+  transition: 0.3s;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.06);  /* ظل خفي لطيف */
+}
+.most-played {
+  padding: 80px 0;
+  background-color: #f7f7f7;
+  border-radius: 120px 120px 120px 120px;  /* ← انحناء كامل */
+  margin-top: 80px;
+}
+.most-played .mp-item .category {
+  font-size: 14px;
+  color: #777;       /* رمادي خفيف مثل Trending */
+  margin-bottom: 4px;
+}
+.most-played .mp-item h4 {
+  font-size: 17px;
+  font-weight: 600;
+  color: #111;   /* غامق مثل القسم الأول */
+  margin-bottom: 8px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* ===========================================
+   Contact Page
+   =========================================== */
+
+/* خلفية بيضاء للجزء اللي تحت الهيرو */
+.contact-main {
+  background-color: #ffffff;
+  padding: 60px 0 90px;
+}
+
+/* شبكة: معلومات يسار + فورم يمين */
+.contact-grid {
+  display: grid;
+  grid-template-columns: 1.1fr 1.3fr;
+  gap: 40px;
+  align-items: flex-start;
+}
+
+/* معلومات التواصل */
+.contact-info h2 {
+  font-size: 24px;
+  font-weight: 700;
+  color: #111827;
+  margin-bottom: 12px;
+}
+
+.contact-info p {
+  font-size: 14px;
+  color: #4b5563;
+  line-height: 1.7;
+  margin-bottom: 10px;
+}
+
+.contact-list {
+  list-style: none;
+  margin-top: 10px;
+}
+
+.contact-list li {
+  font-size: 14px;
+  color: #374151;
+  margin-bottom: 6px;
+}
+
+.contact-list li strong {
+  color: #111827;
+}
+
+/* الفورم */
+.contact-form-wrapper h2 {
+  font-size: 24px;
+  font-weight: 700;
+  color: #111827;
+  margin-bottom: 10px;
+}
+
+.contact-form-wrapper p {
+  font-size: 14px;
+  color: #6b7280;
+  margin-bottom: 20px;
+}
+
+.contact-form .form-group {
+  margin-bottom: 14px;
+}
+
+.contact-form label {
+  display: block;
+  font-size: 13px;
+  font-weight: 600;
+  color: #111827;
+  margin-bottom: 4px;
+}
+
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  padding: 10px 14px;
+  border-radius: 18px;
+  border: 1px solid #d1d5db;
+  font-size: 14px;
+  outline: none;
+  font-family: inherit;
+  resize: vertical;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+  border-color: #0171f9;
+  box-shadow: 0 0 0 2px rgba(1, 113, 249, 0.15);
+}
+
+/* زر الإرسال بنفس ستايل أزرار الموقع */
+.btn-contact {
+  margin-top: 4px;
+  padding: 10px 26px;
+  border-radius: 999px;
+  border: none;
+  background-color: #e75e8d;
+  color: #fff;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.25s;
+}
+
+.btn-contact:hover {
+  background-color: #c84a76;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+/* موبايل */
+@media (max-width: 991px) {
+  .contact-grid {
+    grid-template-columns: 1fr;
+  }
+}

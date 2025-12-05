@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Game Store - Product Details</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body class="shop-page">
+
+  <!-- Header -->
+  <header class="header-area header-sticky">
+    <div class="container">
+      <div class="row">
+        <div class="col-12">
+          <nav class="main-nav">
+            <a href="index.html" class="logo">
+              <img src="assets/images/One-Piece-Logo.png" alt="Game Store Logo" style="width: 158px;" />
+            </a>
+
+            <ul class="nav">
+              <li><a href="index.html">Home</a></li>
+              <li><a href="shop.html">Our Shop</a></li>
+              <li><a href="product-details.html" class="active">Product Details</a></li>
+              <li><a href="contact.html">Contact Us</a></li>
+              <li><a href="login.html">Sign In</a></li>
+            </ul>
+
+            <a class="menu-trigger">
+              <span>Menu</span>
+            </a>
+          </nav>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="shop-hero">
+    <div class="container">
+      <h1 id="game-hero-title">Elden Ring</h1>
+      <p class="breadcrumb" id="game-breadcrumb">
+        Home &gt; Our Shop &gt; Elden Ring
+      </p>
+    </div>
+  </section>
+
+  <!-- Product Details -->
+  <main class="product-details">
+    <div class="container product-details-layout">
+
+      <!-- صورة اللعبة -->
+      <div class="product-details-image">
+        <img id="game-image" src="assets/images/1.jfif" alt="Elden Ring">
+        <div class="product-tag" id="game-tag">-75%</div>
+      </div>
+
+      <!-- معلومات اللعبة -->
+      <div class="product-details-info">
+        <h2 class="product-title" id="game-title">Elden Ring</h2>
+
+        <div class="product-meta">
+          <span class="meta-item">
+            <strong>Genre:</strong> <span id="game-genre">Action RPG</span>
+          </span>
+          <span class="meta-item">
+            <strong>Mode:</strong> <span id="game-mode">Single Player / Online</span>
+          </span>
+          <span class="meta-item">
+            <strong>Platform:</strong> <span id="game-platform">PC / PS5 / Xbox</span>
+          </span>
+        </div>
+
+        <div class="product-price-box">
+          <span class="old-price" id="game-old-price">$98</span>
+          <span class="new-price" id="game-new-price">$24</span>
+          <span class="discount-badge" id="game-discount">-75%</span>
+        </div>
+
+        <p class="product-description" id="game-description">
+          Explore a vast dark fantasy world in Elden Ring. Fight powerful bosses,
+          discover hidden secrets, and create your own build using a deep combat system.
+          This game combines an open world with challenging gameplay and rich lore.
+        </p>
+
+        <ul class="product-features" id="game-features">
+          <!-- يتم تعبئتها من الجافاسكربت لو حبيت لاحقاً -->
+        </ul>
+
+        <div class="product-actions">
+          <button class="btn-primary">Buy Now</button>
+          <button class="btn-secondary">Add to Wishlist</button>
+        </div>
+
+        <div class="product-extra">
+          <p><strong>Release Date:</strong> <span id="game-release">2022</span></p>
+          <p><strong>Developer:</strong> <span id="game-dev">FromSoftware</span></p>
+          <p><strong>Languages:</strong> <span id="game-langs">English, Japanese, Arabic (Subtitles)</span></p>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer-image">
+    <div class="container">
+      <p>© 2025 Game Store. developer Shanks.</p>
+    </div>
+  </footer>
+
+  <!-- سكربت تفاصيل الألعاب (لو حبيت تستخدمه لاحقاً) -->
+  <script src="assets/js/game-details.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

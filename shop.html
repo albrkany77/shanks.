@@ -1,0 +1,496 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, shrink-to-fit=no"
+    />
+
+    <title>Game Store - Shop</title>
+
+    <link rel="stylesheet" href="assets/css/style.css" />
+  </head>
+
+  <body class="shop-page">
+
+    <!-- ***** Header Area Start ***** -->
+    <header class="header-area header-sticky">
+      <div class="container">
+        <div class="row">
+          <div class="col-12">
+            <nav class="main-nav">
+              <a href="index.html" class="logo">
+                <img src="assets/images/One-Piece-Logo.png" alt="Game Store Logo" style="width: 158px;" />
+              </a>
+
+              <ul class="nav">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="shop.html" class="active">Our Shop</a></li>
+                <li><a href="product-details.html">Product Details</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+                <li><a href="login.html">Sign In</a></li>
+              </ul>
+
+              <a class="menu-trigger">
+                <span>Menu</span>
+              </a>
+            </nav>
+          </div>
+        </div>
+      </div>
+    </header>
+    <!-- ***** Header Area End ***** -->
+
+    <!-- ***** Shop Page Start ***** -->
+    <main>
+
+      <!-- Shop Hero -->
+      <section class="shop-hero">
+        <div class="container">
+          <h1>OUR SHOP</h1>
+          <p class="breadcrumb">Home &gt; Our Shop</p>
+        </div>
+      </section>
+
+      <!-- Shop Content -->
+      <section class="shop-content">
+        <div class="container">
+
+          <!-- الفلاتر -->
+          <div class="filter-row">
+            <button class="filter-btn active" data-filter="all">SHOW ALL</button>
+            <button class="filter-btn" data-filter="action">ACTION</button>
+            <button class="filter-btn" data-filter="adventure">ADVENTURE</button>
+            <button class="filter-btn" data-filter="strategy">STRATEGY</button>
+            <button class="filter-btn" data-filter="racing">RACING</button>
+          </div>
+
+          <!-- شبكة الألعاب -->
+          <div class="shop-grid">
+
+            <!-- صفحة 1 – لعبة 1 -->
+            <a href="product-details.html?id=elden-ring" class="shop-card-link">
+              <div class="shop-card" data-category="action" data-page="1">
+                <div class="thumb">
+                  <img src="assets/images/1.jfif" alt="Elden Ring">
+                  <div class="price-badge">
+                    <span class="old-price">$98</span>
+                    <span class="new-price">$24</span>
+                  </div>
+                </div>
+                <div class="card-info">
+                  <div class="text">
+                    <span class="category">Action</span>
+                    <h4>Elden Ring</h4>
+                  </div>
+                  <button class="cart-btn"></button>
+                </div>
+              </div>
+            </a>
+
+            <!-- صفحة 1 – لعبة 2 -->
+            <a href="product-details.html?id=mw2" class="shop-card-link">
+              <div class="shop-card" data-category="action strategy" data-page="1">
+                <div class="thumb">
+                  <img src="assets/images/3.jpg" alt="Call of Duty MW2">
+                  <div class="price-badge">
+                    <span class="old-price">$92</span>
+                    <span class="new-price">$22</span>
+                  </div>
+                </div>
+                <div class="card-info">
+                  <div class="text">
+                    <span class="category">Shooter / Strategy</span>
+                    <h4>Call of Duty: MW2</h4>
+                  </div>
+                  <button class="cart-btn"></button>
+                </div>
+              </div>
+            </a>
+
+            <!-- صفحة 1 – لعبة 3 -->
+            <a href="product-details.html?id=fortnite" class="shop-card-link">
+              <div class="shop-card" data-category="action" data-page="1">
+                <div class="thumb">
+                  <img src="assets/images/social-image-chapter4-s3-3840x2160-d35912cc25ad.jpg" alt="Fortnite">
+                  <div class="price-badge">
+                    <span class="old-price">$45</span>
+                    <span class="new-price">$30</span>
+                  </div>
+                </div>
+                <div class="card-info">
+                  <div class="text">
+                    <span class="category">Battle Royale / Action</span>
+                    <h4>Fortnite</h4>
+                  </div>
+                  <button class="cart-btn"></button>
+                </div>
+              </div>
+            </a>
+
+            <!-- صفحة 1 – لعبة 4 -->
+            <a href="product-details.html?id=gta-v" class="shop-card-link">
+              <div class="shop-card" data-category="action adventure" data-page="1">
+                <div class="thumb">
+                  <img src="assets/images/Grand_Theft_Auto_V.png" alt="GTA V">
+                  <div class="price-badge">
+                    <span class="old-price">$92</span>
+                    <span class="new-price">$22</span>
+                  </div>
+                </div>
+                <div class="card-info">
+                  <div class="text">
+                    <span class="category">Open World / Adventure</span>
+                    <h4>GTA V</h4>
+                  </div>
+                  <button class="cart-btn"></button>
+                </div>
+              </div>
+            </a>
+
+            <!-- صفحة 1 – لعبة 5 -->
+            <a href="product-details.html?id=pubg" class="shop-card-link">
+              <div class="shop-card" data-category="action battle" data-page="1">
+                <div class="thumb">
+                  <img src="assets/images/8.jfif" alt="PUBG">
+                  <div class="price-badge">
+                    <span class="old-price">$50</span>
+                    <span class="new-price">$15</span>
+                  </div>
+                </div>
+                <div class="card-info">
+                  <div class="text">
+                    <span class="category">Battle Royale / Action</span>
+                    <h4>PUBG</h4>
+                  </div>
+                  <button class="cart-btn"></button>
+                </div>
+              </div>
+            </a>
+
+            <!-- صفحة 1 – لعبة 6 -->
+            <a href="product-details.html?id=valorant" class="shop-card-link">
+              <div class="shop-card" data-category="action shooter" data-page="1">
+                <div class="thumb">
+                  <img src="assets/images/17.jfif" alt="Valorant">
+                  <div class="price-badge">
+                    <span class="old-price">$40</span>
+                    <span class="new-price">$20</span>
+                  </div>
+                </div>
+                <div class="card-info">
+                  <div class="text">
+                    <span class="category">Shooter / Action</span>
+                    <h4>Valorant</h4>
+                  </div>
+                  <button class="cart-btn"></button>
+                </div>
+              </div>
+            </a>
+
+            <!-- صفحة 1 – لعبة 7 -->
+            <a href="product-details.html?id=apex" class="shop-card-link">
+              <div class="shop-card" data-category="action battle" data-page="1">
+                <div class="thumb">
+                  <img src="assets/images/9.jfif" alt="Apex Legends">
+                  <div class="price-badge">
+                    <span class="old-price">$60</span>
+                    <span class="new-price">$35</span>
+                  </div>
+                </div>
+                <div class="card-info">
+                  <div class="text">
+                    <span class="category">Battle Royale / Action</span>
+                    <h4>Apex Legends</h4>
+                  </div>
+                  <button class="cart-btn"></button>
+                </div>
+              </div>
+            </a>
+
+            <!-- صفحة 1 – لعبة 8 -->
+            <a href="product-details.html?id=god-of-war" class="shop-card-link">
+              <div class="shop-card" data-category="action adventure" data-page="1">
+                <div class="thumb">
+                  <img src="assets/images/16.jfif" alt="God of War">
+                  <div class="price-badge">
+                    <span class="old-price">$80</span>
+                    <span class="new-price">$49</span>
+                  </div>
+                </div>
+                <div class="card-info">
+                  <div class="text">
+                    <span class="category">Adventure / Action</span>
+                    <h4>God of War</h4>
+                  </div>
+                  <button class="cart-btn"></button>
+                </div>
+              </div>
+            </a>
+
+            <!-- صفحة 2 – لعبة 9 -->
+            <a href="product-details.html?id=forza-horizon-5" class="shop-card-link">
+              <div class="shop-card" data-category="racing" data-page="2">
+                <div class="thumb">
+                  <img src="assets/images/20.jfif" alt="Forza Horizon 5">
+                  <div class="price-badge">
+                    <span class="old-price">$79</span>
+                    <span class="new-price">$39</span>
+                  </div>
+                </div>
+                <div class="card-info">
+                  <div class="text">
+                    <span class="category">Racing</span>
+                    <h4>Forza Horizon 5</h4>
+                  </div>
+                  <button class="cart-btn"></button>
+                </div>
+              </div>
+            </a>
+
+            <!-- صفحة 2 – لعبة 10 -->
+            <a href="product-details.html?id=nfs-heat" class="shop-card-link">
+              <div class="shop-card" data-category="racing" data-page="2">
+                <div class="thumb">
+                  <img src="assets/images/21.jfif" alt="NFS Heat">
+                  <div class="price-badge">
+                    <span class="old-price">$69</span>
+                    <span class="new-price">$29</span>
+                  </div>
+                </div>
+                <div class="card-info">
+                  <div class="text">
+                    <span class="category">Racing</span>
+                    <h4>Need For Speed Heat</h4>
+                  </div>
+                  <button class="cart-btn"></button>
+                </div>
+              </div>
+            </a>
+
+            <!-- صفحة 2 – لعبة 11 -->
+            <a href="product-details.html?id=age-of-empires-iv" class="shop-card-link">
+              <div class="shop-card" data-category="strategy" data-page="2">
+                <div class="thumb">
+                  <img src="assets/images/22.jfif" alt="Age of Empires IV">
+                  <div class="price-badge">
+                    <span class="old-price">$60</span>
+                    <span class="new-price">$35</span>
+                  </div>
+                </div>
+                <div class="card-info">
+                  <div class="text">
+                    <span class="category">Strategy</span>
+                    <h4>Age of Empires IV</h4>
+                  </div>
+                  <button class="cart-btn"></button>
+                </div>
+              </div>
+            </a>
+
+            <!-- صفحة 2 – لعبة 12 -->
+            <a href="product-details.html?id=civilization-vi" class="shop-card-link">
+              <div class="shop-card" data-category="strategy" data-page="2">
+                <div class="thumb">
+                  <img src="assets/images/23.jfif" alt="Civilization VI">
+                  <div class="price-badge">
+                    <span class="old-price">$55</span>
+                    <span class="new-price">$27</span>
+                  </div>
+                </div>
+                <div class="card-info">
+                  <div class="text">
+                    <span class="category">Strategy</span>
+                    <h4>Civilization VI</h4>
+                  </div>
+                  <button class="cart-btn"></button>
+                </div>
+              </div>
+            </a>
+
+            <!-- صفحة 2 – لعبة 13 -->
+            <a href="product-details.html?id=gran-turismo-7" class="shop-card-link">
+              <div class="shop-card" data-category="racing" data-page="2">
+                <div class="thumb">
+                  <img src="assets/images/24.jfif" alt="Gran Turismo 7">
+                  <div class="price-badge">
+                    <span class="old-price">$70</span>
+                    <span class="new-price">$40</span>
+                  </div>
+                </div>
+                <div class="card-info">
+                  <div class="text">
+                    <span class="category">Racing</span>
+                    <h4>Gran Turismo 7</h4>
+                  </div>
+                  <button class="cart-btn"></button>
+                </div>
+              </div>
+            </a>
+
+            <!-- صفحة 2 – لعبة 14 -->
+            <a href="product-details.html?id=f1-2023" class="shop-card-link">
+              <div class="shop-card" data-category="racing" data-page="2">
+                <div class="thumb">
+                  <img src="assets/images/25.jfif" alt="F1 2023">
+                  <div class="price-badge">
+                    <span class="old-price">$75</span>
+                    <span class="new-price">$42</span>
+                  </div>
+                </div>
+                <div class="card-info">
+                  <div class="text">
+                    <span class="category">Racing</span>
+                    <h4>F1 2023</h4>
+                  </div>
+                  <button class="cart-btn"></button>
+                </div>
+              </div>
+            </a>
+
+            <!-- صفحة 2 – لعبة 15 -->
+            <a href="product-details.html?id=assetto-corsa" class="shop-card-link">
+              <div class="shop-card" data-category="racing" data-page="2">
+                <div class="thumb">
+                  <img src="assets/images/26.jfif" alt="Assetto Corsa">
+                  <div class="price-badge">
+                    <span class="old-price">$60</span>
+                    <span class="new-price">$25</span>
+                  </div>
+                </div>
+                <div class="card-info">
+                  <div class="text">
+                    <span class="category">Racing / Simulation</span>
+                    <h4>Assetto Corsa</h4>
+                  </div>
+                  <button class="cart-btn"></button>
+                </div>
+              </div>
+            </a>
+
+            <!-- صفحة 2 – لعبة 16 -->
+            <a href="product-details.html?id=wrc-generations" class="shop-card-link">
+              <div class="shop-card" data-category="racing" data-page="2">
+                <div class="thumb">
+                  <img src="assets/images/30.jfif" alt="WRC Generations">
+                  <div class="price-badge">
+                    <span class="old-price">$65</span>
+                    <span class="new-price">$33</span>
+                  </div>
+                </div>
+                <div class="card-info">
+                  <div class="text">
+                    <span class="category">Racing</span>
+                    <h4>WRC Generations</h4>
+                  </div>
+                  <button class="cart-btn"></button>
+                </div>
+              </div>
+            </a>
+
+            <!-- صفحة 2 – لعبة 17 -->
+            <a href="product-details.html?id=total-war-three-kingdoms" class="shop-card-link">
+              <div class="shop-card" data-category="strategy" data-page="2">
+                <div class="thumb">
+                  <img src="assets/images/27.jfif" alt="Total War: Three Kingdoms">
+                  <div class="price-badge">
+                    <span class="old-price">$80</span>
+                    <span class="new-price">$39</span>
+                  </div>
+                </div>
+                <div class="card-info">
+                  <div class="text">
+                    <span class="category">Strategy</span>
+                    <h4>Total War: Three Kingdoms</h4>
+                  </div>
+                  <button class="cart-btn"></button>
+                </div>
+              </div>
+            </a>
+
+            <!-- صفحة 2 – لعبة 18 -->
+            <a href="product-details.html?id=company-of-heroes-3" class="shop-card-link">
+              <div class="shop-card" data-category="strategy" data-page="2">
+                <div class="thumb">
+                  <img src="assets/images/28.jfif" alt="Company of Heroes 3">
+                  <div class="price-badge">
+                    <span class="old-price">$72</span>
+                    <span class="new-price">$46</span>
+                  </div>
+                </div>
+                <div class="card-info">
+                  <div class="text">
+                    <span class="category">Strategy</span>
+                    <h4>Company of Heroes 3</h4>
+                  </div>
+                  <button class="cart-btn"></button>
+                </div>
+              </div>
+            </a>
+
+            <!-- صفحة 2 – لعبة 19 -->
+            <a href="product-details.html?id=starcraft-ii" class="shop-card-link">
+              <div class="shop-card" data-category="strategy" data-page="2">
+                <div class="thumb">
+                  <img src="assets/images/29.jfif" alt="StarCraft II">
+                  <div class="price-badge">
+                    <span class="old-price">$40</span>
+                    <span class="new-price">$18</span>
+                  </div>
+                </div>
+                <div class="card-info">
+                  <div class="text">
+                    <span class="category">Sci-Fi / Strategy</span>
+                    <h4>StarCraft II</h4>
+                  </div>
+                  <button class="cart-btn"></button>
+                </div>
+              </div>
+            </a>
+
+            <!-- صفحة 2 – لعبة 20 -->
+            <a href="product-details.html?id=stellaris" class="shop-card-link">
+              <div class="shop-card" data-category="strategy" data-page="2">
+                <div class="thumb">
+                  <img src="assets/images/31.jfif" alt="Stellaris">
+                  <div class="price-badge">
+                    <span class="old-price">$55</span>
+                    <span class="new-price">$29</span>
+                  </div>
+                </div>
+                <div class="card-info">
+                  <div class="text">
+                    <span class="category">Strategy / Space</span>
+                    <h4>Stellaris</h4>
+                  </div>
+                  <button class="cart-btn"></button>
+                </div>
+              </div>
+            </a>
+
+          </div>
+
+          <!-- الترقيم (Pagination) -->
+          <div class="shop-pagination">
+            <button class="page-btn" data-page="prev">&lt;</button>
+            <button class="page-btn active" data-page="1">1</button>
+            <button class="page-btn" data-page="2">2</button>
+            <button class="page-btn" data-page="next">&gt;</button>
+          </div>
+
+        </div>
+      </section>
+
+    </main>
+
+    <!-- ***** Footer ***** -->
+    <footer class="footer-image">
+      <div class="container">
+        <p>© 2025 Game Store. developer Shanks</p>
+      </div>
+    </footer>
+
+    <script src="assets/js/main.js"></script>
+  </body>
+</html>
